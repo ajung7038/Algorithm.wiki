@@ -1,8 +1,18 @@
 # [Home](https://github.com/ajung7038/Algorithm/wiki)
+
+## ✏️ Java-Basic
+<details>
+<summary>
+💡 자바
+</summary>
+
+- 자바 기초 문법
+</details>
+
 ## ✏️ Study-Basic
 <details>
 <summary>
-자료구조
+🔆 자료구조
 </summary>
 
 - 배열과 리스트
@@ -15,7 +25,7 @@
 
 <details>
 <summary>
-정렬
+📌 정렬
 </summary>
 
 - 버블 정렬
@@ -29,7 +39,7 @@
 
 <details>
 <summary>
-탐색
+✨ 탐색
 </summary>
 
 - 깊이 우선 탐색
@@ -40,7 +50,7 @@
 
 <details>
 <summary>
-그리디
+📄 그리디
 </summary>
 
 - 그리디 알고리즘
@@ -50,7 +60,7 @@
 
 <details>
 <summary>
-그래프
+🪄 그래프
 </summary>
 
 - 그래프의 표현
@@ -65,7 +75,7 @@
 
 <details>
 <summary>
-트리
+🌳 트리
 </summary>
 
 - 트리 알아보기
@@ -78,7 +88,7 @@
 
 <details>
 <summary>
-기타
+🎸 기타
 </summary>
 
 - 조합
