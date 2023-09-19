@@ -6,7 +6,7 @@
 💡 자바
 </summary>
 
-- 자바 기초 문법
+- [자바 기초 문법](https://github.com/ajung7038/Algorithm/wiki/%EC%9E%90%EB%B0%94-%EA%B8%B0%EC%B4%88-%EB%AC%B8%EB%B2%95)
 </details>
 
 ## ✏️ Study-Basic
