@@ -96,4 +96,4 @@
 </details>
 
 ## 🎯 Troubleshooting
-- 배열과 문자열
+- [배열과 문자열](https://github.com/ajung7038/Algorithm/wiki/%EB%B0%B0%EC%97%B4%EA%B3%BC-%EB%AC%B8%EC%9E%90%EC%97%B4)
