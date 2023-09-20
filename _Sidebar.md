@@ -94,3 +94,6 @@
 - 조합
 - 동적 계획법
 </details>
+
+## 🎯 Troubleshooting
+- 배열과 문자열
