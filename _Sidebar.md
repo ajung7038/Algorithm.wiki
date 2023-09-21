@@ -11,7 +11,7 @@
 🔆 자료구조
 </summary>
 
-- 배열과 리스트
+- [배열과 리스트](https://github.com/ajung7038/Algorithm/wiki/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-:-%EB%B0%B0%EC%97%B4%EA%B3%BC-%EB%A6%AC%EC%8A%A4%ED%8A%B8#%EB%B0%B0%EC%97%B4-%EC%83%9D%EC%84%B1)
 - 구간 합
 - 투 포인터
 - 슬라이딩 윈도우
